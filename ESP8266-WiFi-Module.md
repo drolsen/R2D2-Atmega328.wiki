@@ -1,10 +1,22 @@
 The ESP8266 ESP-01 WiFi Module allows for WiFi communication between the cloud or local networks and remote servers, or can even act as a server. This form of communication is different from Radio or Bluetooth which are considered local communications, the ESP8266 is a full remote communication from anywhere in the world.
 
+## Installing
+
+There are three components needed to installing the ESP8266 onto the Lynxes board.
+- HT7333 3.3v Regulator
+- 10uF Capacitor
+- ESP8266 Module
+- USB to Serial communication breakout board (needs to support 3.3v)
+
+Solder on the 3.3v regulator fist, then the capacitor to the Lynxes board near the ESP8266 mounting location. Make sure you are mindful of the polarity (positive / negative) sides of the 10uF capacitor being installed on the Lynxes board, as it should be clearly marked. Now apply power to the board and with a multimeter, test the voltage of the unmounted pin holes of the NRF24L01 making sure it is getting around 3.3v. Go ahead and power the Lynxes board down now and proceed.
+
+Next we mount / solder the actual module to the Lynxes board and begin configuring / uploading the Lynxes provided ESP8266WiFi.ino sketch to the ESP8266 module.
+
 To get started installing a ESP8266 on a Lynxes board, you will need a USB to Serial communication breakout board or in some versions you can use a Arduino nano as a USB to Serial communication device.
 
-Once the ESP8266 is mounted and soldered to the Lynxes board, you can begin programming the module directly. First, take note of the jumper pin located near the ESP8266 labeld [flash / run]. Flash mode is what you must use when uploading new sketches to the ESP8266, while run mode is what the pin should be set to once you are happy with your sketch or want to test the sketch out in production.
+First, take note of the jumper pin located near the ESP8266 labeld [Flash / Run]. Flash mode is what you must use when uploading new sketches to the ESP8266, while "Run" mode is what the pin should be set to once you are happy with your sketch or want to test the sketch out in production.
 
-With flash mode enabled on the jumper pin and no power applied to the Lynxes baord, go ahead and hook up the USB to Serial communication device to the ESP8266 breakpoint pins near the top right of the Lynxes board. Make sure that you only give 3.3v to the ESP8266 NOT 5V and that the power from the Serial Communication devices and ESP8266 are the same! Note: TX of Serial communication devices goes to RX of ESP8266, RX of Serial Communication devices toes to TX of ESP8266.
+With "Flash" mode enabled on the jumper pin and no power applied to the Lynxes baord, go ahead and hook up the USB to Serial communication device to the ESP8266 breakpoint pins near the top right of the Lynxes board. Make sure that you only give 3.3v to the ESP8266 NOT 5V, and that the power from the Serial Communication devices and ESP8266 are the same! Note: TX of Serial communication devices goes to RX of ESP8266, RX of Serial Communication devices toes to TX of ESP8266.
 
 Now plug in the USB to Serial Communication device to a computer that has the Arduino IDE installed already.
 
