@@ -8,7 +8,7 @@ There are three needed components to installing the NRF24L07 radio communication
 - 10uF Capacitor
 - NRF24L01 module
 
-Solder on the 3.3v regulator fist, then the capacitor to the Lynxes board. Make sure you are mindfull of the polarity (positive / negative) sides of the 10uF capacitor being installed on the Lynxes board, as it should be clearly marked. Now apply power to the board and with a multimeter, test the voltage of the unmounted pin holes of the NRF24L01 making sure it is getting around 3.3v. Go ahead and power the Lynxes board down now and proceed.
+Solder on the 3.3v regulator fist, then the capacitor to the Lynxes board near the NRF24L01 mounting location. Make sure you are mindful of the polarity (positive / negative) sides of the 10uF capacitor being installed on the Lynxes board, as it should be clearly marked. Now apply power to the board and with a multimeter, test the voltage of the unmounted pin holes of the NRF24L01 making sure it is getting around 3.3v. Go ahead and power the Lynxes board down now and proceed.
 
 Next we can mount / solder the actual module to the Lynxes board and begin configuring our Main.ino sketch for Radio communication to another NRF24LO1 module on our remote control.
 
